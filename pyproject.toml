@@ -1,0 +1,22 @@
+[project]
+name = "badminton-broadcast-cv"
+version = "0.1.0"
+description = "Broadcast-grade badminton CV analytics and rendering pipeline"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "numpy",
+    "pillow",
+    "scipy",
+    "psutil",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.ruff]
+line-length = 120
+
